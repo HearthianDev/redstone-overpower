@@ -1,6 +1,5 @@
 package net.HearthianDev.redstoneoverpower.block;
 
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -32,7 +31,6 @@ import org.jspecify.annotations.NonNull;
 import static net.HearthianDev.redstoneoverpower.utils.Initialiser.SCULK_CHAMBER_BLOCK_ENTITY;
 
 public class SculkChamberBlock extends BaseEntityBlock {
-    public static final MapCodec<SculkChamberBlock> CODEC = simpleCodec(SculkChamberBlock::new);
     public static final EnumProperty<SculkChamberMode> MODE;
 
     private static final float[] RESONATION_NOTE_PITCHES = Util.make(new float[16], frequency -> {
@@ -47,11 +45,6 @@ public class SculkChamberBlock extends BaseEntityBlock {
         this.registerDefaultState(this.stateDefinition.any()
             .setValue(MODE, SculkChamberMode.LISTEN)
         );
-    }
-
-    @Override
-    protected @NonNull MapCodec<? extends BaseEntityBlock> codec() {
-        return CODEC;
     }
 
     @Override

@@ -6,12 +6,8 @@
         " I "
     ],
     "key": {
-        "I": {
-            "item": "minecraft:iron_ingot"
-        },
-        "C": {
-            "item": "minecraft:chest"
-        }
+        "I": "minecraft:iron_ingot",
+        "C": "chest"
     },
     "result": {
         "id": "redstoneoverpower:duct"

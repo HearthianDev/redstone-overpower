@@ -6,15 +6,9 @@
     "SSS"
   ],
   "key": {
-    "R": {
-      "item": "minecraft:redstone_torch"
-    },
-    "E": {
-      "item": "minecraft:echo_shard"
-    },
-    "S": {
-      "item": "minecraft:stone"
-    }
+    "R": "minecraft:redstone_torch",
+    "E": "minecraft:echo_shard",
+    "S": "minecraft:stone"
   },
   "result": {
     "id": "redstoneoverpower:logical_comparator"

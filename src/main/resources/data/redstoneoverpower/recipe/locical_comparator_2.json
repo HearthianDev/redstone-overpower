@@ -5,15 +5,9 @@
     "RC"
   ],
   "key": {
-    "E": {
-      "item": "minecraft:echo_shard"
-    },
-    "R": {
-      "item": "minecraft:redstone_torch"
-    },
-    "C": {
-      "item": "minecraft:comparator"
-    }
+    "R": "minecraft:redstone_torch",
+    "E": "minecraft:echo_shard",
+    "C": "minecraft:comparator"
   },
   "result": {
     "id": "redstoneoverpower:logical_comparator"

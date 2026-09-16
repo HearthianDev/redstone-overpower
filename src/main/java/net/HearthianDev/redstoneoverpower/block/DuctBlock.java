@@ -2,7 +2,6 @@ package net.HearthianDev.redstoneoverpower.block;
 
 import com.google.common.collect.ImmutableMap;
 import com.google.common.collect.Maps;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -49,7 +48,6 @@ import java.util.Map;
 import static net.HearthianDev.redstoneoverpower.utils.Initialiser.*;
 
 public class DuctBlock extends BaseEntityBlock implements SimpleWaterloggedBlock {
-    public static final MapCodec<DuctBlock> CODEC = simpleCodec(DuctBlock::new);
     public static final BooleanProperty ENABLED;
     public static final EnumProperty<PipeType> NORTH;
     public static final EnumProperty<PipeType> EAST;
@@ -78,11 +76,6 @@ public class DuctBlock extends BaseEntityBlock implements SimpleWaterloggedBlock
             .setValue(DOWN, PipeType.NONE)
             .setValue(FACING, Direction.NORTH)
         );
-    }
-
-    @Override
-    protected @NonNull MapCodec<? extends BaseEntityBlock> codec() {
-        return CODEC;
     }
 
     private VoxelShape[] generateFacingsToShapeMap() {

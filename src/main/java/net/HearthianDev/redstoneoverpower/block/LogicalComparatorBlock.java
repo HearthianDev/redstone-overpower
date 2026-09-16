@@ -1,6 +1,5 @@
 package net.HearthianDev.redstoneoverpower.block;
 
-import com.mojang.serialization.MapCodec;
 import net.HearthianDev.redstoneoverpower.block.entity.LogicalComparatorBlockEntity;
 import net.HearthianDev.redstoneoverpower.block.enums.LogicalComparatorMode;
 import net.minecraft.core.BlockPos;
@@ -19,8 +18,6 @@ import net.minecraft.world.phys.BlockHitResult;
 import org.jspecify.annotations.NonNull;
 
 public class LogicalComparatorBlock extends DiodeBlock implements EntityBlock {
-    public static final MapCodec<LogicalComparatorBlock> CODEC = simpleCodec(LogicalComparatorBlock::new);
-
     public static final EnumProperty<LogicalComparatorMode> MODE;
 
     public LogicalComparatorBlock(Properties settings) {
@@ -30,11 +27,6 @@ public class LogicalComparatorBlock extends DiodeBlock implements EntityBlock {
             .setValue(POWERED, false)
             .setValue(MODE, LogicalComparatorMode.AND)
         );
-    }
-
-    @Override
-    protected @NonNull MapCodec<? extends DiodeBlock> codec() {
-        return CODEC;
     }
 
     @Override
