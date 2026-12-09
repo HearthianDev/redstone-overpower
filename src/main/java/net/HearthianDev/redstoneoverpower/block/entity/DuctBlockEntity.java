@@ -2,7 +2,7 @@ package net.HearthianDev.redstoneoverpower.block.entity;
 
 import net.HearthianDev.redstoneoverpower.block.DuctBlock;
 import net.HearthianDev.redstoneoverpower.block.enums.PipeType;
-import net.HearthianDev.redstoneoverpower.block.screen.DuctScreenHandler;
+import net.HearthianDev.redstoneoverpower.block.screen.DuctMenu;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.NonNullList;
@@ -82,7 +82,7 @@ public class DuctBlockEntity extends RandomizableContainerBlockEntity {
 
   @Override
   protected @NonNull AbstractContainerMenu createMenu(int syncId, @NonNull Inventory playerInventory) {
-    return new DuctScreenHandler(syncId, playerInventory, this, this.propertyDelegate);
+    return new DuctMenu(syncId, playerInventory, this, this.propertyDelegate);
   }
 
   @Override

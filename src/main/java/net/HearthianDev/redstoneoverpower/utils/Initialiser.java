@@ -24,7 +24,7 @@ import net.HearthianDev.redstoneoverpower.block.*;
 import net.HearthianDev.redstoneoverpower.block.entity.DuctBlockEntity;
 import net.HearthianDev.redstoneoverpower.block.entity.LogicalComparatorBlockEntity;
 import net.HearthianDev.redstoneoverpower.block.entity.SculkChamberBlockEntity;
-import net.HearthianDev.redstoneoverpower.block.screen.DuctScreenHandler;
+import net.HearthianDev.redstoneoverpower.block.screen.DuctMenu;
 
 
 public class Initialiser {
@@ -74,8 +74,8 @@ public class Initialiser {
   public static final Identifier NOTE_BLOCK_SOUND_ID = Identifier.fromNamespaceAndPath(RedstoneOverpower.MOD_ID,"sculk_note_block_sound");
   public static SoundEvent NOTE_BLOCK_SOUND_EVENT = SoundEvent.createVariableRangeEvent(NOTE_BLOCK_SOUND_ID);
 
-  public static final MenuType<DuctScreenHandler> DUCT_SCREEN_HANDLER = new MenuType<>(
-    DuctScreenHandler::new,
+  public static final MenuType<DuctMenu> DUCT_SCREEN_HANDLER = new MenuType<>(
+    DuctMenu::new,
     FeatureFlags.VANILLA_SET
   );
 

@@ -15,16 +15,16 @@ import org.jspecify.annotations.NonNull;
 
 import static net.HearthianDev.redstoneoverpower.utils.Initialiser.DUCT_SCREEN_HANDLER;
 
-public class DuctScreenHandler extends AbstractContainerMenu {
+public class DuctMenu extends AbstractContainerMenu {
   public static final int SLOT_COUNT = 1;
   private final Container inventory;
   private final ContainerData propertyDelegate;
 
-  public DuctScreenHandler(int syncId, Inventory playerInventory) {
+  public DuctMenu(int syncId, Inventory playerInventory) {
     this(syncId, playerInventory, new SimpleContainer(SLOT_COUNT), new SimpleContainerData(SLOT_COUNT));
   }
 
-  public DuctScreenHandler(int syncId, Inventory playerInventory, Container inventory, ContainerData propertyDelegate) {
+  public DuctMenu(int syncId, Inventory playerInventory, Container inventory, ContainerData propertyDelegate) {
     super(DUCT_SCREEN_HANDLER, syncId);
     this.propertyDelegate = propertyDelegate;
     this.inventory = inventory;
@@ -42,12 +42,12 @@ public class DuctScreenHandler extends AbstractContainerMenu {
     // Player inventory
     for (j = 0; j < 3; ++j) {
       for (int k = 0; k < 9; ++k) {
-        this.addSlot(new Slot(playerInventory, k + j * 9 + 9, 8 + k * 18, j * 18 + 51));
+        this.addSlot(new Slot(playerInventory, k + j * 9 + 9, 8 + k * 18, j * 18 + 51, Slot.Section.CONTAINER));
       }
     }
     // Player hotbar
     for (j = 0; j < 9; ++j) {
-      this.addSlot(new Slot(playerInventory, j, 8 + j * 18, 109));
+      this.addSlot(new Slot(playerInventory, j, 8 + j * 18, 109, Slot.Section.CONTAINER));
     }
   }
 

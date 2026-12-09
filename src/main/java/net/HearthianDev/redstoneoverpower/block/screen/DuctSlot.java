@@ -4,15 +4,15 @@ import net.minecraft.world.Container;
 import net.minecraft.world.inventory.Slot;
 
 public class DuctSlot extends Slot {
-  private final DuctScreenHandler ductScreenHandler;
+  private final DuctMenu ductMenu;
 
-  public DuctSlot(Container inventory, int index, int x, int y, DuctScreenHandler ductScreenHandler) {
-    super(inventory, index, x, y);
-    this.ductScreenHandler = ductScreenHandler;
+  public DuctSlot(Container inventory, int index, int x, int y, DuctMenu ductMenu) {
+    super(inventory, index, x, y, Section.CONTAINER);
+    this.ductMenu = ductMenu;
   }
 
   public void setChanged() {
     super.setChanged();
-    this.ductScreenHandler.slotsChanged(this.container);
+    this.ductMenu.slotsChanged(this.container);
   }
 }

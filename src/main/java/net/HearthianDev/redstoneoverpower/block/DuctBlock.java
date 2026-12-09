@@ -286,7 +286,7 @@ public class DuctBlock extends BaseEntityBlock implements SimpleWaterloggedBlock
     @Override
     public @NonNull FluidState getFluidState(BlockState state) {
         if (state.getValue(WATERLOGGED)) {
-            return Fluids.WATER.getSource(false);
+            return Fluids.WATER.getSource();
         }
         return super.getFluidState(state);
     }
